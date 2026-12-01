@@ -26,14 +26,14 @@ const SITE_RULES = [
   },
   {
     id: "dova",
-    name: "DOVA-SYNDROME",
-    label: "DOVA-SYNDROME",
+    name: "OpenTracks（旧DOVA-SYNDROME）",
+    label: "OpenTracks",
     suffix: "",
-    url: "https://dova-s.jp/",
-    ruleUrl: "https://dova-s.jp/_contents/license/",
-    policy: "conditional",
-    note: "原則表記不要だが、曲によっては作曲者名などの表記が必要。必ず曲の配布ページの利用条件を確認し、必要なら作者名欄に作曲者名を入力。",
-    verified: "2026-07-04"
+    url: "https://opentracks.com/",
+    ruleUrl: "https://opentracks.com/help/articles/license/",
+    policy: "optional",
+    note: "表記は原則任意（歓迎）。商用利用・加工OK。注意：2027年1月1日以降に新たに公開する音楽・リズムゲームで楽曲を演奏・プレイの対象にする場合は、楽曲名・作曲者名の表記が必須。政治・宗教などのコンテンツは作者の事前許諾が必要で、成人向けは作者ごとの記載を確認。YouTubeのContent ID等への登録、音源が主役のコンテンツ（作業用BGMなど）は禁止。",
+    verified: "2026-12-01"
   },
   {
     id: "selab",
@@ -142,8 +142,8 @@ const SITE_RULES = [
     url: "https://musmus.main.jp/",
     ruleUrl: "https://musmus.main.jp/info.html",
     policy: "required",
-    note: "表記必須（例：音楽：MusMus）。商用利用・加工OK。注意：YouTubeのContent ID登録は禁止。二次配布・著作権管理団体への登録・楽曲の視聴が主目的のコンテンツは禁止。",
-    verified: "2026-07-09"
+    note: "表記必須（例：音楽：MusMus）。商用利用OK。フェード・ループ・カット等の加工OK（曲の内容が変わる改変は不可）。注意：YouTubeのContent ID登録は禁止。AIに読み込ませた改変（生成AIアレンジ・音源分離・音声変換など）やAI学習への利用も禁止。二次配布・著作権管理団体への登録・楽曲の視聴が主目的のコンテンツは禁止。",
+    verified: "2026-12-01"
   },
   {
     id: "musicisvfr",
