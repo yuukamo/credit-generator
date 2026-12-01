@@ -21,7 +21,7 @@ const SITE_RULES = [
     url: "https://otologic.jp/",
     ruleUrl: "https://otologic.jp/free/license.html",
     policy: "required",
-    note: "CC BY 4.0。OtoLogicの素材利用が伝わる表記が必要。URLまたは「CC BY 4.0」の併記を推奨（公式例：「BGM by OtoLogic(CC BY 4.0)」）。",
+    note: "CC BY 4.0。OtoLogicの素材利用が伝わる表記が必要。URLまたは「CC BY 4.0」の併記を推奨（公式例：「BGM by OtoLogic(CC BY 4.0)」）。旧Music is VFR（2019年1月1日に改名）の素材もこちらを選択。",
     verified: "2026-07-04"
   },
   {
@@ -144,17 +144,6 @@ const SITE_RULES = [
     policy: "required",
     note: "表記必須（例：音楽：MusMus）。商用利用OK。フェード・ループ・カット等の加工OK（曲の内容が変わる改変は不可）。注意：YouTubeのContent ID登録は禁止。AIに読み込ませた改変（生成AIアレンジ・音源分離・音声変換など）やAI学習への利用も禁止。二次配布・著作権管理団体への登録・楽曲の視聴が主目的のコンテンツは禁止。",
     verified: "2026-12-01"
-  },
-  {
-    id: "musicisvfr",
-    name: "Music is VFR",
-    label: "Music is VFR",
-    suffix: "",
-    url: "https://musicisvfr.com/",
-    ruleUrl: "https://musicisvfr.com/",
-    policy: "required",
-    note: "表記必須（「Music is VFR」の表記）。商用利用・加工OK。有料契約（2,000円）で表記を不要にできる。注意：性的・暴力的なコンテンツへの使用は禁止。",
-    verified: "2026-07-09"
   },
   {
     id: "bgmer",
