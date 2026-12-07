@@ -153,8 +153,8 @@ const SITE_RULES = [
     url: "https://bgmer.net/",
     ruleUrl: "https://bgmer.net/terms",
     policy: "none",
-    note: "クレジット表記は不要（推奨。例：音楽：BGMer）。商用利用・加工・アレンジOK。注意：YouTubeのContent ID登録は禁止。自作と偽る行為・無許可販売・著作権管理団体への無断登録は禁止。",
-    verified: "2026-07-09"
+    note: "クレジット表記は不要（推奨。例：音楽：BGMer）。ただし「BGM紹介動画」「BGM転載動画」などに使う場合は、概要欄へのクレジット表記が必須。商用利用・加工・アレンジOK。注意：YouTubeのContent ID登録は禁止。自作と偽る行為・無許可販売・著作権管理団体への無断登録は禁止。",
+    verified: "2026-12-07"
   },
   {
     id: "hurtrecord",
